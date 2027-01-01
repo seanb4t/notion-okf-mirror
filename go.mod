@@ -1,6 +1,6 @@
 module github.com/seanb4t/notion-okf-mirror
 
-go 1.25
+go 1.25.0
 
 require (
 	github.com/knadh/koanf/parsers/yaml v1.1.1
@@ -8,7 +8,7 @@ require (
 	github.com/knadh/koanf/providers/env/v2 v2.0.2
 	github.com/knadh/koanf/providers/file v1.2.1
 	github.com/knadh/koanf/v2 v2.4.1
-	golang.org/x/text v0.30.0
+	golang.org/x/text v0.39.0
 	gopkg.in/yaml.v3 v3.0.1
 )
 
